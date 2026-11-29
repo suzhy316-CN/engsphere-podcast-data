@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:50:53.177Z",
+  "updatedAt": "2026-11-29T22:24:38.732Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -188,7 +188,7 @@
       "category": "learn-english",
       "podcastTitle": "Culips Everyday English",
       "episodeId": 63679920847,
-      "title": "Simplified Speech #257 – Dentists, concerts, and rice cookers",
+      "title": "Everyday English chat: dentists, concerts and rice cookers | Simplified Speech #257",
       "description": "Black Friday sale: one week only Our Black Friday sale starts Friday, November 27. For one week, you can get a yearly Culips membership for $126. That’s 30% less than paying monthly for a year. You’ll get every lesson, all of our study tools, unlimited live speaking classes, and ad-free audio, all in our new app. There’s no coupon code. Just visit Culips.com before the sale ends on Thursday, December 3. Get the Black Friday deal at Culips.com. Andrew and Indiana catch up on what they’ve been doing lately. Indiana tells a story...",
       "audioUrl": "https://media.blubrry.com/culips/content.blubrry.com/culips/SS257_Regular.mp3",
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4884f06374b60bae.jpg",
@@ -202,8 +202,8 @@
       "category": "learn-english",
       "podcastTitle": "Culips Everyday English",
       "episodeId": 63543698935,
-      "title": "Bonus Episode #184 – Misery loves company",
-      "description": "In this bonus episode, Andrew and Indiana open the Culips Hotline for the first time. Listeners from around the world sent in stories about stressful mornings. Andrew and Indiana react to each one, and Indiana shares a bad morning of her own. Listen along to learn some vocabulary that will help make your English more natural and to improve your listening fluency. The brand new Culips app is live! Study this episode with an interactive transcript and vocabulary glossary: Open this lesson in the Culips app. Want to be on the next Culips...",
+      "title": "Misery loves company: listener stories about stressful mornings | Bonus Episode #184",
+      "description": "In this bonus episode, Andrew and Indiana open the Culips Hotline for the first time. Listeners from around the world sent in stories about stressful mornings. Andrew and Indiana react to each one, and Indiana shares a bad morning of her own. Listen along to learn some vocabulary that will help make your English more natural and to improve your listening fluency. Study this episode in the Culips app Interactive transcript and vocabulary glossary: English lesson: “Misery loves company”. Study materials for this episode The interactive transcript and vocabulary glossary are free...",
       "audioUrl": "https://media.blubrry.com/culips/content.blubrry.com/culips/B184_Regular.mp3",
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4884f06374b60bae.jpg",
       "durationSeconds": 1906,
@@ -299,6 +299,20 @@
       "feedId": 201470,
       "category": "learn-english",
       "podcastTitle": "Espresso English Podcast",
+      "episodeId": 63913857115,
+      "title": "A or AN historic event?",
+      "description": "🎁 Download Free PDF 💻 Espresso English Courses 📖 $1 Grammar E-Books ✨ 70% off ALL courses & e-books!",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/espressoenglish/historic.mp3?dest-id=212704",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/5e958c1a24072ec0.jpg",
+      "durationSeconds": 85,
+      "datePublished": 1795972320,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 201470,
+      "category": "learn-english",
+      "podcastTitle": "Espresso English Podcast",
       "episodeId": 63873775096,
       "title": "IN school or AT school?",
       "description": "🎁 Download Free PDF 💻 Espresso English Courses 📖 $1 Grammar E-Books ✨ 70% off ALL courses & e-books!",
@@ -320,20 +334,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/5e958c1a24072ec0.jpg",
       "durationSeconds": 83,
       "datePublished": 1795799460,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 201470,
-      "category": "learn-english",
-      "podcastTitle": "Espresso English Podcast",
-      "episodeId": 63781085771,
-      "title": "Everybody IS or ARE happy?",
-      "description": "🎁 Download Free PDF 💻 Espresso English Courses 📖 $1 Grammar E-Books ✨ 70% off ALL courses & e-books!",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/espressoenglish/everybody-is-are.mp3?dest-id=212704",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/5e958c1a24072ec0.jpg",
-      "durationSeconds": 94,
-      "datePublished": 1795713000,
       "titleZh": null,
       "descZh": null
     },
