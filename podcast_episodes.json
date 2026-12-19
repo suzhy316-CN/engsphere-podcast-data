@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:19:13.830Z",
+  "updatedAt": "2026-12-19T22:42:10.476Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -1559,6 +1559,20 @@
       "feedId": 980370,
       "category": "ideas",
       "podcastTitle": "TED Talks Daily",
+      "episodeId": 64894249263,
+      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+      "description": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to have more meaningful conversations, sharing a simple yet powerful approach to transform how you communicate. This episode originally aired in 2025. Hosted on Acast. See acast.com/privacy for more information.",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4d9ff8cd1acf8d75.jpg",
+      "durationSeconds": 919,
+      "datePublished": 1797696000,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 980370,
+      "category": "ideas",
+      "podcastTitle": "TED Talks Daily",
       "episodeId": 64844438806,
       "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
       "description": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and shows how going green can be better, faster, cheaper and profitable too. Hosted on Acast. See acast.com/privacy for more information.",
@@ -1580,20 +1594,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4d9ff8cd1acf8d75.jpg",
       "durationSeconds": 918,
       "datePublished": 1797523200,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 980370,
-      "category": "ideas",
-      "podcastTitle": "TED Talks Daily",
-      "episodeId": 64738374148,
-      "title": "Meet the chemists saving endangered animals | Tim Cernak",
-      "description": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea turtles, Panamanian golden frogs and other species facing extinction. Hosted on Acast. See acast.com/privacy for more information.",
-      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4d9ff8cd1acf8d75.jpg",
-      "durationSeconds": 535,
-      "datePublished": 1797436800,
       "titleZh": null,
       "descZh": null
     },
