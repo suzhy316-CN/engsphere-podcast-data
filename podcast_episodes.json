@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:52:47.794Z",
+  "updatedAt": "2026-12-20T16:34:45.036Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -887,6 +887,20 @@
       "feedId": 884186,
       "category": "mind",
       "podcastTitle": "Meditation Minis",
+      "episodeId": 64926537158,
+      "title": "Letting in the Sparkling Light: A Meditation for Holiday Stress",
+      "description": "Holiday stress? Here's a short guided meditation for now through Christmas and New Year's. Close your eyes, breathe in the sparkling lights, and let them fill you with a more magical feeling from head to toe. ✨ Please don't listen while driving or doing anything that needs your full attention. (Originally released December 2020 · Remastered 2026) • Have an idea for a meditation topic or imagery? • More relaxing resources for anxiety, stress, confidence, and sleep • Chel's private session openings (when available) All at chelhamilton.com",
+      "audioUrl": "https://www.buzzsprout.com/2556039/episodes/20301721-letting-in-the-sparkling-light-a-meditation-for-holiday-stress.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/0252e0ee4ff8f3ac.jpg",
+      "durationSeconds": 453,
+      "datePublished": 1797775200,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 884186,
+      "category": "mind",
+      "podcastTitle": "Meditation Minis",
       "episodeId": 58439821373,
       "title": "Lake Meditation for Overwhelm: Find Calm and Clarity",
       "description": "Feeling overwhelmed? This guided lake visualization lets the ripples in your mind settle so you can see clearly again and respond to life's challenges with more ease. • Have an idea for a meditation topic or imagery? • More relaxing resources for anxiety, stress, confidence, and sleep • Chel's private session openings (when available) All at chelhamilton.com",
@@ -908,20 +922,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/0252e0ee4ff8f3ac.jpg",
       "durationSeconds": 508,
       "datePublished": 1782025200,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 884186,
-      "category": "mind",
-      "podcastTitle": "Meditation Minis",
-      "episodeId": 56300855261,
-      "title": "Meditation for Balance: Find Your Natural Rhythm",
-      "description": "Balance isn't a fixed point you reach and hold. It's a rhythm. Using the image of a grandfather clock pendulum, this meditation helps you find your natural flow and gradually raise your set point, so feeling good becomes your new normal. [Remastered 2026. Originally released 2016.] • Have an idea for a meditation topic or imagery? • More relaxing resources for anxiety, stress, confidence, and sleep • Chel's private session openings (when available) All at chelhamilton.com",
-      "audioUrl": "https://www.buzzsprout.com/2556039/episodes/19241178-meditation-for-balance-find-your-natural-rhythm.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/0252e0ee4ff8f3ac.jpg",
-      "durationSeconds": 408,
-      "datePublished": 1781679600,
       "titleZh": null,
       "descZh": null
     },
