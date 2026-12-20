@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:34:45.036Z",
+  "updatedAt": "2026-12-20T23:00:35.416Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -1475,6 +1475,20 @@
       "feedId": 437685,
       "category": "history",
       "podcastTitle": "Everything Everywhere Daily",
+      "episodeId": 64936763923,
+      "title": "Dune",
+      "description": "In the late 1950s, a journalist traveled to the Oregon coast to research a story about sand dunes. He never finished the article, but his research ultimately led to one of the most influential works of science fiction ever written. He created an extraordinarily detailed universe that blended politics, religion, ecology, economics, and philosophy into an epic story set thousands of years in the future. His creation would inspire generations of writers, filmmakers, and game designers. Learn more about Dune and the universe created by Frank Herbert on this episode of Everything Everywhere...",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/op3.dev/e/pscrb.fm/rss/p/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/prefix.up.audio/s/traffic.megaphone.fm/GLSS5014772540.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/81dfcc1ea5d24ee0.jpg",
+      "durationSeconds": 984,
+      "datePublished": 1797760800,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 437685,
+      "category": "history",
+      "podcastTitle": "Everything Everywhere Daily",
       "episodeId": 64878063508,
       "title": "The Spanish Armada",
       "description": "In the late 16th century, the world's most powerful empire assembled an enormous fleet to invade a neighboring kingdom and overthrow its monarch. On paper, the invasion should have succeeded. The invading force had enormous resources, experienced soldiers, and the pope's backing. However, logistical problems, determined resistance, and the forces of nature combined to create one of the most consequential military failures in European history. Learn more about the Spanish Armada and how its defeat changed the course of history on this episode of Everything Everywhere Daily. ⁠Shop th...",
@@ -1496,20 +1510,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/d6586f44b771a740.jpg",
       "durationSeconds": 1039,
       "datePublished": 1797588000,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 437685,
-      "category": "history",
-      "podcastTitle": "Everything Everywhere Daily",
-      "episodeId": 64775357587,
-      "title": "The Nutmeg Wars",
-      "description": "In the 17th century, one of the most valuable commodities in the world could only be found on a handful of tiny islands in a remote corner of Southeast Asia. The desire to control this commodity led to the destruction of an indigenous civilization, fueled wars between European powers, and even played a role in determining the fate of the island of Manhattan. Yet, in the end, control of this substance meant absolutely nothing. Learn more about the nutmeg wars and the extraordinary lengths nations went to control a humble spice on this e...",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/op3.dev/e/pscrb.fm/rss/p/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/prefix.up.audio/s/traffic.megaphone.fm/GLSS8685957174.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/249631ce95052233.jpg",
-      "durationSeconds": 838,
-      "datePublished": 1797501600,
       "titleZh": null,
       "descZh": null
     },
