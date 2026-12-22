@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:28:20.126Z",
+  "updatedAt": "2026-12-22T21:13:08.700Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -1559,6 +1559,20 @@
       "feedId": 980370,
       "category": "ideas",
       "podcastTitle": "TED Talks Daily",
+      "episodeId": 65029130009,
+      "title": "My $60 million science experiment | Mark Rober (re-release)",
+      "description": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers. That's why he's spending 60 million dollars to build a STEM curriculum kids actually want. With squirrel obstacle courses, giant lasers and elephant toothpaste explosions, who wouldn't want to learn from YouTube's top engineer? (This episode originally aired in May 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
+      "durationSeconds": 951,
+      "datePublished": 1797955200,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 980370,
+      "category": "ideas",
+      "podcastTitle": "TED Talks Daily",
       "episodeId": 64977753362,
       "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
       "description": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection shapes resilience, vulnerability and burnout. (This episode originally aired on March 3, 2026) Hosted on Acast. See acast.com/privacy for more information.",
@@ -1580,20 +1594,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4eaea2f118320621.jpg",
       "durationSeconds": 1726,
       "datePublished": 1797750000,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 980370,
-      "category": "ideas",
-      "podcastTitle": "TED Talks Daily",
-      "episodeId": 64894249263,
-      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
-      "description": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to have more meaningful conversations, sharing a simple yet powerful approach to transform how you communicate. This episode originally aired in 2025. Hosted on Acast. See acast.com/privacy for more information.",
-      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4d9ff8cd1acf8d75.jpg",
-      "durationSeconds": 919,
-      "datePublished": 1797696000,
       "titleZh": null,
       "descZh": null
     },
@@ -1811,6 +1811,20 @@
       "feedId": 171816,
       "category": "sports",
       "podcastTitle": "Men In Blazers",
+      "episodeId": 65027759639,
+      "title": "Antonee Robinson on Representing the USMNT, Pochettino’s Departure & America’s Next Generation, presented by Michelob ULTRA | Men in Blazers 12/22/26",
+      "description": "Antonee Robinson joins Rog to reflect on the highs and lows of representing the USMNT this past summer, from the opening win against Paraguay to the disappointment of the Round of 16 exit against Belgium. Robinson shares stories from inside the US camp and discusses Mauricio Pochettino’s departure for Manchester United, the emergence of a new generation of American talent, and his hopes for the national team in 2027 following the appointment of Roberto Martínez. Plus, Antonee reflects on his career at Fulham and reveals the toughest player he’s ever defended. Presented by Michelob ULTRA. Check out t...",
+      "audioUrl": "https://rss.art19.com/episodes/b12c6f6f-3603-4365-93ff-5c3581850cf8.mp3?rss_browser=BAhJIg9BZ2dyaXZhdG9yBjoGRVQ%3D--5373ab09f7e0575889ee994727fc435324328290",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/e24ce5fe847cb111.jpg",
+      "durationSeconds": 2183,
+      "datePublished": 1797937200,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 171816,
+      "category": "sports",
+      "podcastTitle": "Men In Blazers",
       "episodeId": 64992183733,
       "title": "Arsenal Top at Christmas, Manchester United Rock Bottom & Gakpo Leads Liverpool Past Tottenham: Men in Blazers 12/21/26",
       "description": "Rog and Rory Smith break down Arsenal’s 3-2 win over Manchester United, a result that leaves the Gunners six points clear at the top and United bottom of the Premier League. The two discuss Mauricio Pochettino’s tactical changes and United’s relegation fears, and reflect on Mikel Arteta’s seven years in charge at Arsenal. They also discuss Cody Gakpo’s brace against Tottenham and whether Manchester City are too reliant on Erling Haaland. Elsewhere, Dominic Calvert-Lewin’s resurgence continues as Leeds climb to fifth, Newcastle’s European ambitions are reignited, and Brighton continue to impress. Rog and Rory also...",
@@ -1832,20 +1846,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/e24ce5fe847cb111.jpg",
       "durationSeconds": 1401,
       "datePublished": 1797627480,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 171816,
-      "category": "sports",
-      "podcastTitle": "Men In Blazers",
-      "episodeId": 64796742271,
-      "title": "Manchester United’s Nightmare Before Christmas at the Emirates, Liverpool and Tottenham Battle for Momentum, Unai Emery’s Villa Take on Chelsea | Big Weekend Preview 12/17/26",
-      "description": "Rog, Rory Smith and Humphrey Ker preview another massive weekend of Premier League football, starting with league leaders Arsenal welcoming a struggling Manchester United to the Emirates. After four defeats in Mauricio Pochettino’s first five league games, could United find themselves bottom of the table at Christmas? Meanwhile, Liverpool and Tottenham search for consistency in their rollercoaster seasons. Is this a rebuilding year for Andoni Iraola’s Liverpool, and what do we make of Roberto De Zerbi’s unpredictable Spurs? Over at Stamford Bridge, Xabi Alonso faces another injury setback in attack as Unai Emery’s Aston Villa look to...",
-      "audioUrl": "https://rss.art19.com/episodes/ce771d28-0188-4b6a-b3b7-820541b54cea.mp3?rss_browser=BAhJIg9BZ2dyaXZhdG9yBjoGRVQ%3D--5373ab09f7e0575889ee994727fc435324328290",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/d9e28df14e603a45.jpg",
-      "durationSeconds": 2450,
-      "datePublished": 1797527280,
       "titleZh": null,
       "descZh": null
     },
