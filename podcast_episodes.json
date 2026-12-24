@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:00:54.971Z",
+  "updatedAt": "2026-12-24T04:14:02.390Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -527,7 +527,7 @@
       "title": "Terrestrials: The Dark",
       "description": "As an extra holiday treat, and because it features one of our very own, Radiolab reporter Annie McEwen, we're dropping an episode from our sister show, Terrestrials, as an extra little bonus in our feed this week. You see, Annie has been scared of the dark since she was a kid. Now, she has a three-year-old who cries when his nightlight goes out--and she's determined to help him overcome his fear. So, while camping in the woods, she asks a question that might seem obvious but is actually super complex: why is it dark at night? Is...",
       "audioUrl": "https://pscrb.fm/rss/p/mgln.ai/e/14/prfx.byspotify.com/e/dts.podtrac.com/pts/redirect.mp3/waaa.wnyc.org/758af4c0-a2c3-47ec-a2d8-05f41bfbde51/episodes/2de97928-5970-4b74-8813-c6d07baf7385/audio/128/default.mp3?aid=rss_feed&awCollectionId=758af4c0-a2c3-47ec-a2d8-05f41bfbde51&awEpisodeId=2de97928-5970-4b74-8813-c6d07baf7385&feed=EmVW7VGp",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/e02ddb1f4759d1f4.jpg",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/0c781294a339d7b4.jpg",
       "durationSeconds": 2458,
       "datePublished": 1797364800,
       "titleZh": null,
@@ -1433,6 +1433,20 @@
       "feedId": 1365765,
       "category": "history",
       "podcastTitle": "The Rest Is History",
+      "episodeId": 65095018063,
+      "title": "Dickens: The Story That Made Christmas (Part 2)",
+      "description": "How did the ghosts of Charles Dickens’ own past inspire his masterpiece, A Christmas Carol? Did it revolutionise the Victorian Christmas? And, why was the novel so politically groundbreaking for the English speaking world? Join Tom and Dominic as they tell the story behind the creation of Dickens’ beloved A Christmas Carol, and its impact upon Victorian society, and Christmas traditions more broadly. ⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, ne...",
+      "audioUrl": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT5324485815.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/42bc5d98c9e7ebcb.jpg",
+      "durationSeconds": 4160,
+      "datePublished": 1798070700,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 1365765,
+      "category": "history",
+      "podcastTitle": "The Rest Is History",
       "episodeId": 64944224286,
       "title": "Dickens: How He Became Britain’s Greatest Writer (Part 1)",
       "description": "Why was Charles Dickens’ family history so checkered? How did episodes from his troubled early life inspire famous novels like Oliver Twist and Nicholas Nickleby? What were his early literary triumphs? And, who did he marry…? Join Tom and Dominic as they delve into the early life and influences of one of Britain’s greatest writers: Charles Dickens. ⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠. ...",
@@ -1454,20 +1468,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/359ddd484e5b3b4f.jpg",
       "durationSeconds": 6124,
       "datePublished": 1797465900,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 1365765,
-      "category": "history",
-      "podcastTitle": "The Rest Is History",
-      "episodeId": 64607125150,
-      "title": "Watergate: The Cover-Up Unravels (Part 3)",
-      "description": "Why did Vice President Spiro Agnew’s sudden confession of bribery and tax fraud serve as Nixon’s best insurance policy against impeachment? How did White House counsel John Dean turn from Nixon’s fixer into the ultimate backstabber? And, how did Nixon’s desperate televised promise of \"no whitewash at the White House\" end up describing his sealed fate? Join Dominic and Tom as they dive deeper into the secrets and plots of Nixon’s Watergate scandal. ⁠⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a...",
-      "audioUrl": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT3453232614.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/d9b080eba3441e4c.jpg",
-      "durationSeconds": 4600,
-      "datePublished": 1797206700,
       "titleZh": null,
       "descZh": null
     },
@@ -1853,6 +1853,20 @@
       "feedId": 743065,
       "category": "sports",
       "podcastTitle": "The Bill Simmons Podcast",
+      "episodeId": 65088918204,
+      "title": "RIP Clint Eastwood, Plus a Holiday Mega-Mailbag and Week 16 NFL Picks With Joe House",
+      "description": "The Ringer’s Bill Simmons remembers the late Clint Eastwood. Then, Joe House comes on to talk about the Chiefs before answering mailbag questions and ending with their Ringer 107 picks for the week. (0:00) Intro (1:41) Remembering Clint Eastwood (20:17) Counting out the Chiefs (26:06) Mailbag questions (01:09:48) Ringer 107 picks, Week 16 Host: Bill Simmons Guest: Joe House Producers: Chia Hao Tat and Eduardo Ocampo This episode is brought to you by State Farm. Create a Personalized Price Pl...",
+      "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT8599856121.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/f004ba2bd5f686de.jpg",
+      "durationSeconds": 6005,
+      "datePublished": 1798059300,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 743065,
+      "category": "sports",
+      "podcastTitle": "The Bill Simmons Podcast",
       "episodeId": 65041653024,
       "title": "The Pats!!! Plus: An NBA Power Poll (First Trimester Edition) With Kirk Goldsberry.",
       "description": "The Ringer’s Bill Simmons starts the pod by reacting to the Patriots stunning the Chiefs. Then, Kirk Goldsberry joins to talk about Luka Doncic’s shooting proficiency before diving into an NBA power poll. (0:00) Intro: Patriots-Chiefs thoughts (11:10) Luka’s shooting (25:44) Power Poll (25:52) Two Ping-Pong Balls, One Cup (Power Poll) (38:23) Trade Machine Warriors (Power Poll) (48:55) Come Back in a Month (Power Poll) (56:36) Holy F---ING HELL (Power Poll) (01:04:44) One Move Away … Maybe (Power Poll) (01:13:19) Officially Lingering (Power Poll) (01:22...",
@@ -1874,20 +1888,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/f004ba2bd5f686de.jpg",
       "durationSeconds": 6929,
       "datePublished": 1797840660,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 743065,
-      "category": "sports",
-      "podcastTitle": "The Bill Simmons Podcast",
-      "episodeId": 64814487696,
-      "title": "A Nuggets Life Raft, AD’s Future, a Mega-Mailbag, and Week 15 NFL Picks With Joe House and Tom Pelissero",
-      "description": "The Ringer’s Bill Simmons and Joe House react to the latest NBA news before diving into a mailbag. Then, Tom Pelissero comes on to preview the football weekend and discuss some NFL topics. Finally, House returns to make their Ringer 107 picks for the week. (0:00) Intro (2:04) Aaron Gordon trade (14:03) Grizzlies potential (20:25) The Anthony Davis sweepstakes (27:54) Mailbag (01:05:32) NFL weekend preview (01:12:11) The Pick Six with Tom Pelissero (01:37:13) Ringer 107 picks, Week 15 Host: Bill Simmons Guests: Joe Ho...",
-      "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT7704680787.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/f004ba2bd5f686de.jpg",
-      "durationSeconds": 7600,
-      "datePublished": 1797564720,
       "titleZh": null,
       "descZh": null
     }
