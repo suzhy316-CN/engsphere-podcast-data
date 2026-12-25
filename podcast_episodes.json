@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:59:26.383Z",
+  "updatedAt": "2026-12-25T03:57:47.522Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -1769,6 +1769,20 @@
       "feedId": 6559880,
       "category": "sports",
       "podcastTitle": "The Rest Is Football",
+      "episodeId": 65148625537,
+      "title": "Merry Christmas",
+      "description": "A short message from Gary to say a big thank you to all our listeners for their support so far this season and give an update on some of the exciting things we’ve got planned for 2027. Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+      "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT9353279723.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/353ee0584e1ea23d.jpg",
+      "durationSeconds": 79,
+      "datePublished": 1798167600,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 6559880,
+      "category": "sports",
+      "podcastTitle": "The Rest Is Football",
       "episodeId": 65051281425,
       "title": "Man Utd's youth dilemma, Bellingham's PL future, and signing of the season",
       "description": "Gary, Alan and Micah answer your questions and the topics range from Manchester United's reluctance to play youngsters, Jude Bellingham's Premier League future, and who has been the best summer signing so far. All that plus whether refs should be interviewed after games, the lost art of the screamer, and whether Manchester United going down would be good or bad for football. Discover the new BOSS Bottled Eau de Toilette Intense now at Boots You...",
@@ -1790,20 +1804,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/99727797685327d7.jpg",
       "durationSeconds": 2644,
       "datePublished": 1797872880,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 6559880,
-      "category": "sports",
-      "podcastTitle": "The Rest Is Football",
-      "episodeId": 64814231422,
-      "title": "Mikel Merino \"Arsenal want to create a dynasty\"",
-      "description": "Gary sits down with Arsenal and Spain midfielder Mikel Merino for a fascinating one-on-one conversation about a remarkable period in his career. Merino opens up about a breakout 2026 that saw him win the Premier League and the World Cup while becoming a father. He also reflects on the mental challenge of a five-month injury layoff during Arsenal’s title race and reveals the “winning mentality” that drives him after so much success. He shares his insights on young talents like Max Dowman and Lamine Yamal, and what sets them apart. Merino also discusses what makes Mikel...",
-      "audioUrl": "https://pdst.fm/e/traffic.megaphone.fm/GLT8783138967.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/353ee0584e1ea23d.jpg",
-      "durationSeconds": 3303,
-      "datePublished": 1797562800,
       "titleZh": null,
       "descZh": null
     },
