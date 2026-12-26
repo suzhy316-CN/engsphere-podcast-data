@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:46:52.594Z",
+  "updatedAt": "2026-12-26T17:11:21.758Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -719,6 +719,20 @@
       "feedId": 52651,
       "category": "science",
       "podcastTitle": "Something You Should Know",
+      "episodeId": 65211827897,
+      "title": "An Amazing Journey Through Our Solar System & A Culinary History of the Sandwich - SYSK Choice",
+      "description": "Could a penny dropped from the top of the Empire State Building kill someone walking on the sidewalk below? It's a question people have debated for years. This episode begins with a look at the fascinating physics behind this hypothetical experiment and what would actually happen if you were the unlucky person standing underneath. Source: Bill Sones, author of Can A Guy Get Pregnant? (https://amzn.to/3ZZbwkF). Imagine standing on the surface of another world. What would you see? What would it feel like to walk around? What does the moon actually smell like? And what...",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/mgln.ai/e/495/pdrl.fm/60a606/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/traffic.megaphone.fm/SBP4783272908.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
+      "durationSeconds": 2840,
+      "datePublished": 1798272180,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 52651,
+      "category": "science",
+      "podcastTitle": "Something You Should Know",
       "episodeId": 65121903470,
       "title": "What Really Happens to the Stuff You Throw Away & Why You're Making Housework Too Hard",
       "description": "Do you ask people to take off their shoes before coming into your home? Some people insist on it, while others think it's unnecessary. So what are your shoes actually bringing into your house, and how concerned should you be? This episode begins with a look at the science behind leaving your shoes at the door. https://www.sharp.com/health-news/should-shoes-be-removed-at-home Once you toss something into the trash or recycling bin, it's pretty much out of sight, out of mind. But what happens to it next might astonish you. How much of what you carefully separate...",
@@ -740,20 +754,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
       "durationSeconds": 1484,
       "datePublished": 1797926580,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 52651,
-      "category": "science",
-      "podcastTitle": "Something You Should Know",
-      "episodeId": 64965137509,
-      "title": "How One Minute Can Change Your Life & What Your Brain Does Behind Your Back",
-      "description": "Finding the perfect gift for someone can be agonizing. But perhaps we're making the whole process much more complicated than it needs to be. Some interesting research offers a surprisingly simple approach to gift-giving that you probably haven't considered. Listen before you buy another gift. https://news.asu.edu/20261204-business-and-entrepreneurship-thought-counts-holiday-giftgiving Think about something you'd really like to change about yourself or your life. Now imagine spending just one minute doing something about it. Sounds almost pointless, doesn't it? Yet the fact that it requires so little time and effort may be precisely what makes it so effective...",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/mgln.ai/e/495/pdrl.fm/60a606/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/traffic.megaphone.fm/SBP9244655045.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
-      "durationSeconds": 3003,
-      "datePublished": 1797840180,
       "titleZh": null,
       "descZh": null
     },
@@ -1559,6 +1559,20 @@
       "feedId": 980370,
       "category": "ideas",
       "podcastTitle": "TED Talks Daily",
+      "episodeId": 65215534877,
+      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+      "description": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature. The result? A joyful case for caring about what we're at risk of losing. (This episode originally aired in March 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
+      "durationSeconds": 917,
+      "datePublished": 1798300800,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 980370,
+      "category": "ideas",
+      "podcastTitle": "TED Talks Daily",
       "episodeId": 65173616816,
       "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
       "description": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces together an iconic song with the VSO School of Music Orchestra (and a little help from the audience in the TED Theater). Turns out, all you need is some improvisational magic. (This episode originally aired in June 2026.) Hosted on Acast. See acast.com/privacy for more information.",
@@ -1580,20 +1594,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
       "durationSeconds": 945,
       "datePublished": 1798088400,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 980370,
-      "category": "ideas",
-      "podcastTitle": "TED Talks Daily",
-      "episodeId": 65055956710,
-      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
-      "description": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming to a community of millions inspired to help protect the wildlife. Visit with Bean the Hawk, Winnie the Moo and more — and see what the future of conservation looks like. (This episode originally aired on May 12, 2026.) Hosted on Acast. See acast.com/privacy for more information.",
-      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
-      "durationSeconds": 744,
-      "datePublished": 1798002000,
       "titleZh": null,
       "descZh": null
     },
