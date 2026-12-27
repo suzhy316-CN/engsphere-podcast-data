@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:33:43.166Z",
+  "updatedAt": "2026-12-27T10:53:14.569Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -1475,6 +1475,20 @@
       "feedId": 437685,
       "category": "history",
       "podcastTitle": "Everything Everywhere Daily",
+      "episodeId": 65244038274,
+      "title": "The Rise and Fall of the De Beers Cartel",
+      "description": "For over a century, one company achieved what most businesses could only dream of. It controlled the global supply of a valuable commodity, dictated prices, and convinced generations of consumers that buying its product was essential to one of life’s most important milestones. Its influence was so great that even the Soviet Union cooperated with it during the Cold War. However, despite its enormous power, it couldn’t maintain its grip on the market forever. Learn more about the rise and fall of the De Beers diamond cartel on this epis...",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/op3.dev/e/pscrb.fm/rss/p/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/prefix.up.audio/s/traffic.megaphone.fm/GLSS7860680924.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/b62f0ce84fb00105.jpg",
+      "durationSeconds": 962,
+      "datePublished": 1798365600,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 437685,
+      "category": "history",
+      "podcastTitle": "Everything Everywhere Daily",
       "episodeId": 65203529294,
       "title": "Project Gemini",
       "description": "In 1961, President John F. Kennedy committed the United States to landing a man on the Moon by the end of the decade. At the time, NASA had only fifteen minutes of human spaceflight experience. Getting to the Moon would require mastering an entirely new set of skills, including maneuvering in orbit, connecting spacecraft, and working in the vacuum of space. In less than two years, NASA would accomplish all of these objectives and more. Learn more about Project Gemini and how it paved the way for the Moon landing on this...",
@@ -1496,20 +1510,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/0f84634f78fa3530.jpg",
       "durationSeconds": 849,
       "datePublished": 1798192800,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 437685,
-      "category": "history",
-      "podcastTitle": "Everything Everywhere Daily",
-      "episodeId": 65114185749,
-      "title": "The Plum Pudding Riots and the Puritan War on Christmas (Encore)",
-      "description": "Christmas is the time of year for getting together with loved ones, celebrating, and giving gifts. As a song says, “It’s the most wonderful time of the year.” Nobody could possibly dislike Christmas, right? Well, some people don’t like Christmas, and historically, some people really didn’t like Christmas. 17th-centuryIn fact, in 17th-century England, they actually banned Christmas… and that did not go over well. Learn more about the Plum Pudding Riots and the Puritan War on Christmas on this episode of Everything Everywhere Daily. ⁠Shop the store at ⁠⁠Sh...",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/op3.dev/e/pscrb.fm/rss/p/tracking.swap.fm/track/6bpBPtHL977KJxLX2zPs/prefix.up.audio/s/traffic.megaphone.fm/GLSS2759360640.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/908c5acccd214c94.jpg",
-      "durationSeconds": 878,
-      "datePublished": 1798106400,
       "titleZh": null,
       "descZh": null
     },
