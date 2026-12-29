@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:53:50.307Z",
+  "updatedAt": "2026-12-29T19:27:17.446Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -719,6 +719,20 @@
       "feedId": 52651,
       "category": "science",
       "podcastTitle": "Something You Should Know",
+      "episodeId": 65345008725,
+      "title": "SYSK TRENDING-The Hidden Mathematics of Everyday Life",
+      "description": "You think of someone you haven't spoken to in years and suddenly they call you. What are the odds of that happening? Is it just a random coincidence or could there be something more to it? Life is full of curious little mysteries that seem to defy explanation. Yet when you understand some of the hidden forces at work, many of these seemingly inexplicable things start to make sense. Why is it so difficult to find a four-leaf clover? Is there a better day of the week to buy a lottery ticket? Why do you sometimes wait...",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/mgln.ai/e/495/pdrl.fm/60a606/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/traffic.megaphone.fm/SBP6785524131.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
+      "durationSeconds": 1508,
+      "datePublished": 1798531380,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 52651,
+      "category": "science",
+      "podcastTitle": "Something You Should Know",
       "episodeId": 65295824556,
       "title": "Legal Mistakes You Don’t Know You’re Making & The Wonderful Weirdness of Music",
       "description": "A wonderful meal at a great restaurant can be ruined by the fact that you can barely hear the person sitting across from you. Interestingly, even in a notoriously noisy restaurant, some tables are considerably quieter than others. This episode begins with some advice on where to sit the next time you go out to eat. https://ascentistaudiology.com/blog/tips-tricks-for-hearing-in-noisy-restaurants/ There are things about the law that most people don't know — and often don't discover until it's too late. For instance, when is it in your best interest to keep your mouth shut? What should you kn...",
@@ -740,20 +754,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
       "durationSeconds": 2840,
       "datePublished": 1798272180,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 52651,
-      "category": "science",
-      "podcastTitle": "Something You Should Know",
-      "episodeId": 65121903470,
-      "title": "What Really Happens to the Stuff You Throw Away & Why You're Making Housework Too Hard",
-      "description": "Do you ask people to take off their shoes before coming into your home? Some people insist on it, while others think it's unnecessary. So what are your shoes actually bringing into your house, and how concerned should you be? This episode begins with a look at the science behind leaving your shoes at the door. https://www.sharp.com/health-news/should-shoes-be-removed-at-home Once you toss something into the trash or recycling bin, it's pretty much out of sight, out of mind. But what happens to it next might astonish you. How much of what you carefully separate...",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/mgln.ai/e/495/pdrl.fm/60a606/pscrb.fm/rss/p/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/traffic.megaphone.fm/SBP5252275971.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/a660aa429903ba9a.jpg",
-      "durationSeconds": 2883,
-      "datePublished": 1798099380,
       "titleZh": null,
       "descZh": null
     },
@@ -1559,6 +1559,20 @@
       "feedId": 980370,
       "category": "ideas",
       "podcastTitle": "TED Talks Daily",
+      "episodeId": 65347064986,
+      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+      "description": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life. Drawing on his experience inside government and living the consequences of speaking openly, he says that the real threat to US democracy isn't the politicians or hard-liners — it's the two-thirds of Americans who don’t speak up. (This talk contains mature language.) (This episode originally aired in May 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
+      "durationSeconds": 1317,
+      "datePublished": 1798560000,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 980370,
+      "category": "ideas",
+      "podcastTitle": "TED Talks Daily",
       "episodeId": 65303436003,
       "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
       "description": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly flattening what makes you unique. Hear her tips for how to use AI to fuel your curiosity and expand your world instead. (This episode originally aired in August 2026.) Hosted on Acast. See acast.com/privacy for more information.",
@@ -1580,20 +1594,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
       "durationSeconds": 2202,
       "datePublished": 1798387200,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 980370,
-      "category": "ideas",
-      "podcastTitle": "TED Talks Daily",
-      "episodeId": 65215534877,
-      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
-      "description": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature. The result? A joyful case for caring about what we're at risk of losing. (This episode originally aired in March 2026.) Hosted on Acast. See acast.com/privacy for more information.",
-      "audioUrl": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/6207c960fcbd01e3.jpg",
-      "durationSeconds": 917,
-      "datePublished": 1798300800,
       "titleZh": null,
       "descZh": null
     },
