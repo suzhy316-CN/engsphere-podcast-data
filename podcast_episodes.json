@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:27:17.446Z",
+  "updatedAt": "2026-12-30T01:09:29.160Z",
   "episodes": [
     {
       "feedId": 60308,
@@ -173,6 +173,20 @@
       "feedId": 407440,
       "category": "learn-english",
       "podcastTitle": "Culips Everyday English",
+      "episodeId": 65362767293,
+      "title": "Simplified Speech #261 – Umbrellas",
+      "description": "It’s been raining a lot where Andrew and Indiana live, so today they’re talking about umbrellas. They compare how people stay dry in different countries and share some stories from rainy days. You’ll also learn useful English vocabulary like “to tote [something] around,” “to track [something] through [somewhere],” “right from under one’s nose,” “vain,” and “to be at a standstill.” Listening to this conversation will help you improve your listening skills and feel more comfortable speaking about everyday situations in English. This shorter episode is perfect for listening to two or three times, which is a grea...",
+      "audioUrl": "https://media.blubrry.com/culips/content.blubrry.com/culips/SS261_Regular.mp3",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4884f06374b60bae.jpg",
+      "durationSeconds": 786,
+      "datePublished": 1798590924,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 407440,
+      "category": "learn-english",
+      "podcastTitle": "Culips Everyday English",
       "episodeId": 65086701437,
       "title": "Chatterbox #357 – Predictions for 2027",
       "description": "As 2026 comes to an end, Andrew and Anna look back at some predictions and goals from last year’s episodes. Then they look ahead to 2027, talk about some popular predictions for the new year, and make their own. In this episode, you’ll learn useful English vocabulary like “to miss the mark,” “you won’t catch me (doing something),” “strapped for cash,” “a trifecta,” “to run [something] by [someone],” and “a spin-off.” Listening to Andrew and Anna check their old predictions and make new ones will help you learn how English speakers talk about the future and say whether a guess was right...",
@@ -194,20 +208,6 @@
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4884f06374b60bae.jpg",
       "durationSeconds": 819,
       "datePublished": 1797640657,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
-      "feedId": 407440,
-      "category": "learn-english",
-      "podcastTitle": "Culips Everyday English",
-      "episodeId": 64601889277,
-      "title": "Bonus Episode #185 – My fall 2026 marathon story",
-      "description": "In this bonus episode, Andrew tells the story of running in the 2026 JTBC Marathon in Seoul, South Korea. He talks about his summer of training, what race day was like, and what he hopes to do next. Listen along to learn some vocabulary that will help make your English more natural and to improve your listening fluency. Study this episode in the Culips app Interactive transcript and vocabulary glossary: Open this lesson in the Culips app. Study materials for this episode The interactive transcript and vocabulary glossary are free for everyone...",
-      "audioUrl": "https://media.blubrry.com/culips/content.blubrry.com/culips/B185_Regular.mp3",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/4884f06374b60bae.jpg",
-      "durationSeconds": 2681,
-      "datePublished": 1797204548,
       "titleZh": null,
       "descZh": null
     },
@@ -1643,6 +1643,20 @@
       "feedId": 311840,
       "category": "ideas",
       "podcastTitle": "Freakonomics Radio",
+      "episodeId": 65363560793,
+      "title": "“We’ve Got to Figure Out How to Live Together”",
+      "description": "The conductor Jeannette Sorrell hears Handel’s Messiah as a story about overcoming adversity and exclusion. A startling discovery about her own family gave it an even deeper meaning. (A companion episode to our “Making ‘Messiah’” series.) SOURCES: Jeannette Sorrell, founder and artistic director of Apollo's Fire, conductor, and harpsichordist. RESOURCES: \"Sorrell leads a warm and glowing 'Messiah' with the Philharmonic,\" by George Grella (New York Classical Review, 2026). \"Apollo’s Fire, Birmingham Town Hall, review: 'agile grace and unforced energy,'\" by Ivan Hewett (The Telegraph, 2014). EXTRAS:\"Making Messiah,\" by Freakonomics Radio (2025).<br...",
+      "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/349cf823-6efc-456a-bab5-63b567003ce0/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=349cf823-6efc-456a-bab5-63b567003ce0&feed=Y8lFbOT4",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/2c90092468e1d648.jpg",
+      "durationSeconds": 2344,
+      "datePublished": 1798592400,
+      "titleZh": null,
+      "descZh": null
+    },
+    {
+      "feedId": 311840,
+      "category": "ideas",
+      "podcastTitle": "Freakonomics Radio",
       "episodeId": 65162879524,
       "title": "How Handel Got His Mojo Back (Update)",
       "description": "When he wrote Messiah (in 24 days), Handel was past his prime and nearly broke. One night in Dublin changed all that. (Part two of “Making Messiah.”) SOURCES: Charles King, political scientist at Georgetown University.Chris Scobie, curator of music, manuscripts, and archives at the British Library.Ellen Harris, musicologist and professor emeritus at MIT.Mark Risinger, teacher at St. Bernard's School.Philip Rushforth, organist and master of the choristers at the Chester Cathedral.Proinnsías Ó Duinn, conductor and music director of Our Lady's Choral Society. RESOURCES:Every Valley: The Desperate Lives and Troubled Times That Made...",
@@ -1668,25 +1682,11 @@
       "descZh": null
     },
     {
-      "feedId": 311840,
-      "category": "ideas",
-      "podcastTitle": "Freakonomics Radio",
-      "episodeId": 64711681109,
-      "title": "Is Screen Time as Poisonous as We Think? (Update)",
-      "description": "Young people have been reporting a sharp rise in anxiety and depression. This maps neatly onto the global rise of the smartphone. Some researchers are convinced that one is causing the other. But in this episode, first published in 2024, we ask: how strong is the evidence? SOURCES: David Blanchflower, professor of economics at Dartmouth College.Lauren Oyler, novelist and cultural critic.Andrew Przybylski, professor of human behavior and technology at the University of Oxford. RESOURCES: \"The Declining Mental Health Of The Young And The Global Disappearance Of The Hump Shape In Age In Unhappiness,\" by Da...",
-      "audioUrl": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/d1079f65-c26e-4f78-a178-a369b5e9787b/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=d1079f65-c26e-4f78-a178-a369b5e9787b&feed=Y8lFbOT4",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/2e61658b2e219bba.jpg",
-      "durationSeconds": 2450,
-      "datePublished": 1797382800,
-      "titleZh": null,
-      "descZh": null
-    },
-    {
       "feedId": 714258,
       "category": "ideas",
       "podcastTitle": "How I Built This",
       "episodeId": 65311915530,
-      "title": "Ariat: Beth Cross. How the Riding Boot Reebok Passed On Launched the World's Biggest Equestrian Brand",
+      "title": "Ariat: Beth Cross. The Consulting Assignment that Launched the World's Biggest Equestrian Brand",
       "description": "In 1990, Beth Cross and her friend Pam Parker were young consultants working on a project for Reebok. Their job was to find sports that hadn't gotten the athletic-shoe treatment yet, and they came back with one nobody at Reebok had thought about: horseback riding. Riding boots back then had stiff leather soles, no cushioning, and almost no support. So Beth and Pam pitched a riding boot built like a sneaker. Reebok passed. But the executive they pitched, Angel Martinez, told them to go build it themselves, and he became one of their first investors. Beth...",
       "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP2988351632.mp3",
       "imageUrl": "https://cdn.jsdelivr.net/gh/suzhy316-CN/engsphere-podcast-data@main/covers/d18afad582e3dc33.jpg",
